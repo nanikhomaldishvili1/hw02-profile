@@ -7,10 +7,10 @@ let coveredLectures = 2;
 const isStudent = true;
 coveredLectures = 3;
 
-let card = `Hello, my name is ${firstName}, i'm ${age} years old, I live in ${birthPlace} and i got covered ${coveredLectures} lectures!`
+let card = `Hello, my name is ${firstName}, i'm ${age} years old, I live in ${birthPlace} and i got covered ${coveredLectures} lectures!`;
 
-console.log(card)
+console.log(card);
 
-console.log(typeof 23)
-console.log(typeof birthPlace)
-console.log(typeof isStudent)
+console.log(typeof age);
+console.log(typeof birthPlace);
+console.log(typeof isStudent);
